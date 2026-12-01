@@ -1,2 +1,1 @@
-#Club de foot : Site présentant le club du Real Madrid (ses joueurs, statistiques..)
-Fondé en 1902.
+# Stade du Real Madrid : stade Santiago Bernabeu, environ 83000 spectateurs possible
