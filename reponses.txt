@@ -1,0 +1,21 @@
+1. git switch -c feature-joueurs
+
+2. Les 3 zones dans l'ordre : le working directory (palmares.txt), la staging area apres git add, puis le depot local apres git commit
+
+3. En cas de conflit, par exemple sur palmares.txt dans mon cas, Git insere: <<<<<<< HEAD (version de main), 																												     ======= (qui sépare les 2 versions) 
+									    
+									     >>>>>>> feature-palmares (version de l'autre branche).
+
+4. git merge --abort annule la fusion en cours (lorsqu'il y a un conflit) et remet le depot dans l'etat d'avant le merge (en annulant le conflit).
+
+5. git restore --staged notes.txt retire le fichier de la zone d'attente sans l'effacer du disque.
+
+6. git mv joueurs.csv equipe/joueurs.csv deplace le fichier en conservant son historique.
+
+7. Le .gitignore indique a Git les fichiers et dossiers a ne pas suivre. Dans mon projet : .env (secrets), videos/ (fichiers lourds), *.log et *.tmp (famille de fichiers).
+
+8. git diff montre les differences entre le working directory et la zone d'attente. git diff --staged montre celles entre la zone d'attente et le dernier commit.
+
+9. Des petits commits frequents rendent l'historique lisible, facilitent la recherche d'un bug et les retours en arriere, limitent les conflits et decrivent chaque changement precisement.
+
+10. git push -u origin main pousse la branche main vers GitHub (depot Club_foot) et definit le suivi upstream, ce qui permet ensuite d'utiliser simplement git push (qui envoie les commits a GitHub).
