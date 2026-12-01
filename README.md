@@ -1,2 +1,1 @@
-#Club de foot : Site présentant le club du Real Madrid (ses joueurs, statistiques..)
-Fondé en 1902.
+# Real Madrid : club le plus titré d'Europe et l'un des plus titrés au monde !
